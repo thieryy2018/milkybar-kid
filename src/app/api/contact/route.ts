@@ -138,7 +138,8 @@ export async function POST(request: Request) {
 
     const { error } = await resend.emails.send({
       from: "DJ Jimbo Website <enquiries@mightymilkybarkid.co.uk>",
-      to: "craigtownley@gmail.com",
+      to: "jimmymyers001@gmail.com",
+      bcc: "craigtownley@gmail.com",
       replyTo: fullPayload.email,
       subject: `New Booking Enquiry - ${fullPayload.eventType || "Enquiry"} - ${fullPayload.name}`,
       html: buildEmailHtml(fullPayload),
