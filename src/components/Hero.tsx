@@ -23,7 +23,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative aspect-[3/2] w-full overflow-hidden bg-black lg:aspect-auto lg:h-screen"
+      className="relative mt-16 aspect-[3/2] w-full overflow-hidden bg-black lg:mt-0 lg:aspect-auto lg:h-screen"
     >
       {/* Disco light beams, desktop gutters only */}
       <div className="absolute inset-0 hidden lg:block">
