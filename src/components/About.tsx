@@ -2,7 +2,7 @@ import Image from "next/image";
 import { Phone } from "lucide-react";
 
 const STATS = [
-  { label: "30+ Years Experience" },
+  { label: "20+ Years Experience" },
   { label: "500+ Events" },
   { label: "All Occasions" },
 ];
