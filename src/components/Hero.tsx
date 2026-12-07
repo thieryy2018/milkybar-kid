@@ -66,7 +66,7 @@ export default function Hero() {
             fill
             priority
             sizes="100vw"
-            className="object-cover lg:rounded-2xl lg:object-contain"
+            className="object-contain lg:rounded-2xl"
           />
         </div>
       </div>
