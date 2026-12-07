@@ -76,9 +76,23 @@ export default function Hero() {
       <AnimatePresence>
         {showButtons && (
           <>
+            {/* Mobile: phone-only bar, sticky full-width to bottom */}
             <motion.a
               href="tel:07756790528"
-              className="fixed bottom-24 left-1/2 z-10 flex -translate-x-1/2 items-center gap-2 rounded-full bg-brand-red px-6 py-3 text-base font-bold text-brand-gold shadow-lg shadow-black/50 sm:bottom-10"
+              className="fixed inset-x-0 bottom-0 z-10 flex w-full items-center justify-center gap-2 bg-brand-red px-6 py-4 text-base font-bold text-brand-gold shadow-lg shadow-black/50 sm:hidden"
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: 20 }}
+              transition={{ duration: 0.4 }}
+            >
+              <Phone className="relative z-10 h-5 w-5" />
+              <span className="relative z-10">07756 790 528</span>
+            </motion.a>
+
+            {/* Desktop: pill phone button + Book Now button */}
+            <motion.a
+              href="tel:07756790528"
+              className="fixed bottom-10 left-1/2 z-10 hidden -translate-x-1/2 items-center gap-2 rounded-full bg-brand-red px-6 py-3 text-base font-bold text-brand-gold shadow-lg shadow-black/50 sm:flex"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 20 }}
@@ -96,7 +110,7 @@ export default function Hero() {
             <motion.button
               type="button"
               onClick={scrollToBooking}
-              className="fixed bottom-6 right-6 z-10 rounded-full bg-brand-red px-7 py-3 text-sm font-bold uppercase tracking-wide text-brand-cream shadow-lg shadow-black/50 transition-transform hover:scale-105 sm:bottom-10 sm:right-10"
+              className="fixed bottom-10 right-10 z-10 hidden rounded-full bg-brand-red px-7 py-3 text-sm font-bold uppercase tracking-wide text-brand-cream shadow-lg shadow-black/50 transition-transform hover:scale-105 sm:block"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: 20 }}
