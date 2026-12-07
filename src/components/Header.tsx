@@ -5,7 +5,6 @@ import { Menu, X } from "lucide-react";
 import {
   FacebookIcon,
   InstagramIcon,
-  YoutubeIcon,
   TikTokIcon,
 } from "@/components/icons/SocialIcons";
 
@@ -20,7 +19,6 @@ const NAV_LINKS = [
 const SOCIAL_LINKS = [
   { label: "Facebook", href: "https://www.facebook.com/p/DJ-JIMBO-61566030866425/", Icon: FacebookIcon },
   { label: "Instagram", href: "https://www.instagram.com/jimmyers001/?googsrc=ai-uk", Icon: InstagramIcon },
-  { label: "YouTube", href: "https://youtube.com", Icon: YoutubeIcon },
 ];
 
 export default function Header() {
