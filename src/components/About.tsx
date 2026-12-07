@@ -36,9 +36,9 @@ export default function About() {
           </p>
 
           <p className="mt-4 text-base leading-relaxed text-brand-cream/70">
-            A familiar face on the Exeter events scene, Jimbo regularly hosts
-            local quiz nights and themed parties, 80s nights included, and
-            is a proud supporter of the Exeter Leukaemia Fund (ELF), DJing at
+            A familiar face on the Exeter events scene, Jimbo regularly plays
+            themed parties, 80s nights included, and is a proud supporter of
+            the Exeter Leukaemia Fund (ELF), DJing at
             charity fundraisers throughout the year. He's also played
             Christmas events at Exeter Chiefs three years running, bringing
             the tunes to the Fez Army.
