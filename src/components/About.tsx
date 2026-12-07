@@ -39,9 +39,9 @@ export default function About() {
             A familiar face on the Exeter events scene, Jimbo regularly hosts
             local quiz nights and themed parties, 80s nights included, and
             is a proud supporter of the Exeter Leukaemia Fund (ELF), DJing at
-            charity fundraisers throughout the year. He's also occasionally
-            on the tunes for Exeter Chiefs fans, bringing the music to events
-            with the Fez Army.
+            charity fundraisers throughout the year. He's also played
+            Christmas events at Exeter Chiefs three years running, bringing
+            the tunes to the Fez Army.
           </p>
 
           <a
