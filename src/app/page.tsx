@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
+import ChristmasBanner from "@/components/ChristmasBanner";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
 import Gallery from "@/components/Gallery";
@@ -114,6 +115,7 @@ export default function Home() {
       />
       <Header />
       <main>
+        <ChristmasBanner />
         <Hero />
         <About />
         <Gallery />
