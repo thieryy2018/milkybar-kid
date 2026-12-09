@@ -14,7 +14,7 @@ export default function About() {
         {/* Photo */}
         <div className="relative mx-auto aspect-[4/5] w-full max-w-sm overflow-hidden rounded-xl border border-brand-gold/30 shadow-xl shadow-black/50">
           <Image
-            src="/images/gallery/jimbo.jpg"
+            src="/images/gallery/jim-hero.jpeg"
             alt="DJ Jimbo, The Mighty Milkybar Kid"
             fill
             sizes="(min-width: 1024px) 384px, 100vw"
