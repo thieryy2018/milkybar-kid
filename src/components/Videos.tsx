@@ -1,12 +1,13 @@
 import { Disc3 } from "lucide-react";
 
-type Platform = "youtube" | "tiktok" | "facebook";
+type Platform = "youtube" | "tiktok" | "facebook" | "local";
 
 type VideoItem = {
   id: number;
   title: string;
   platform: Platform;
   url: string;
+  portrait?: boolean;
 };
 
 // Paste Jimbo's real YouTube / TikTok / Facebook video URLs here.
@@ -34,6 +35,43 @@ const VIDEOS: VideoItem[] = [
     title: "Social Club Night",
     platform: "facebook",
     url: "https://www.facebook.com/reel/684556587401109",
+  },
+  {
+    id: 5,
+    title: "DJ Jimbo Live",
+    platform: "local",
+    url: "/videos/26978e64-85a8-48d1-9d29-b561fbe2e386.mp4",
+  },
+  {
+    id: 6,
+    title: "DJ Jimbo Live",
+    platform: "local",
+    url: "/videos/4136884b-95eb-41a7-a9a2-5af74653b01b.mp4",
+  },
+  {
+    id: 7,
+    title: "DJ Jimbo Live",
+    platform: "local",
+    url: "/videos/78456b68-f5f1-4b10-8c1a-7f0f77788202.mp4",
+  },
+  {
+    id: 8,
+    title: "DJ Jimbo Live",
+    platform: "local",
+    url: "/videos/db9e7811-1443-4a9c-8be2-75a33379c06e.mp4",
+    portrait: true,
+  },
+  {
+    id: 9,
+    title: "DJ Jimbo Live",
+    platform: "local",
+    url: "/videos/e2d4d33e-9b14-45d7-a2dc-8a647f2b2d71.mp4",
+  },
+  {
+    id: 10,
+    title: "DJ Jimbo Live",
+    platform: "local",
+    url: "/videos/ed1cdfff-b38d-4035-b1a9-ebac4f376aee.mp4",
   },
 ];
 
@@ -95,9 +133,11 @@ export default function Videos() {
 
         <div className="mt-12 grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-2">
           {VIDEOS.map((video) => {
-            const embedSrc = getEmbedSrc(video);
+            const embedSrc =
+              video.platform === "local" ? null : getEmbedSrc(video);
             const isPortrait =
-              video.platform === "tiktok" || video.url.includes("/reel/");
+              video.portrait ??
+              (video.platform === "tiktok" || video.url.includes("/reel/"));
 
             return (
               <div
@@ -109,7 +149,14 @@ export default function Videos() {
                     isPortrait ? "aspect-[9/16] max-w-xs" : "aspect-video"
                   }`}
                 >
-                  {embedSrc ? (
+                  {video.platform === "local" ? (
+                    <video
+                      className="absolute inset-0 h-full w-full object-cover"
+                      src={video.url}
+                      controls
+                      preload="metadata"
+                    />
+                  ) : embedSrc ? (
                     <iframe
                       className="absolute inset-0 h-full w-full"
                       src={embedSrc}
